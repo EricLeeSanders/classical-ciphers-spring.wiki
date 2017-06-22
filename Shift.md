@@ -17,35 +17,36 @@ The Classical Cipher program uses frequency analysis to determine what the shift
 
 The shift auto decryption is extremely efficient. Here is an example of the output  
 ```
-Doing an automatic shift decryption...  
-Frequency 19) 0.13021523512430297 Difference w/ English  
-Frequency 8) 0.20735336800540133 Difference w/ English  
-Frequency 4) 0.23433411626716413 Difference w/ English  
-Frequency 15) 0.23839563344724415 Difference w/ English  
-Frequency 23) 0.2476242560097049 Difference w/ English  
-Frequency 6) 0.2528138267340006 Difference w/ English  
-Frequency 5) 0.25345983865578925 Difference w/ English  
-Frequency 12) 0.2546210710279467 Difference w/ English  
-Frequency 21) 0.27341867559543154 Difference w/ English  
-Frequency 20) 0.2793861050477844 Difference w/ English  
-Frequency 10) 0.280091594975866 Difference w/ English  
-Frequency 17) 0.28071045651997717 Difference w/ English  
-Frequency 18) 0.2821797640214184 Difference w/ English  
-Frequency 1) 0.2822360429304977 Difference w/ English  
-Frequency 7) 0.2831474493028549 Difference w/ English  
-Frequency 16) 0.2861480619204514 Difference w/ English  
-Frequency 25) 0.28639566694821483 Difference w/ English  
-Frequency 9) 0.2886471616508046 Difference w/ English  
-Frequency 2) 0.29277999437382385 Difference w/ English  
-Frequency 26) 0.2939840058468685 Difference w/ English  
-Frequency 11) 0.3003549005460156 Difference w/ English  
-Frequency 24) 0.3006309176298208 Difference w/ English  
-Frequency 3) 0.301133361778672 Difference w/ English  
-Frequency 22) 0.3022428052755441 Difference w/ English  
-Frequency 14) 0.3058817655848433 Difference w/ English  
-Frequency 13) 0.31779313719259705 Difference w/ English  
-The best choice to shift is: 19  
-Doing a shift decryption...  
-Shift decryption complete!  
-PREPARETHEFORCESWEATTACKATMIDNIGHT  
+Beginning shift auto decryption...
+Possible shifts ordered by their difference to English: 
+FrequencyNode [shift=19, frequency=0.13021523512430297]
+FrequencyNode [shift=8, frequency=0.20735336800540133]
+FrequencyNode [shift=4, frequency=0.23433411626716413]
+FrequencyNode [shift=15, frequency=0.23839563344724415]
+FrequencyNode [shift=23, frequency=0.2476242560097049]
+FrequencyNode [shift=6, frequency=0.2528138267340006]
+FrequencyNode [shift=5, frequency=0.25345983865578925]
+FrequencyNode [shift=12, frequency=0.2546210710279467]
+FrequencyNode [shift=21, frequency=0.27341867559543154]
+FrequencyNode [shift=20, frequency=0.2793861050477844]
+FrequencyNode [shift=10, frequency=0.280091594975866]
+FrequencyNode [shift=17, frequency=0.28071045651997717]
+FrequencyNode [shift=18, frequency=0.2821797640214184]
+FrequencyNode [shift=1, frequency=0.2822360429304977]
+FrequencyNode [shift=7, frequency=0.2831474493028549]
+FrequencyNode [shift=16, frequency=0.2861480619204514]
+FrequencyNode [shift=25, frequency=0.28639566694821483]
+FrequencyNode [shift=9, frequency=0.2886471616508046]
+FrequencyNode [shift=2, frequency=0.29277999437382385]
+FrequencyNode [shift=26, frequency=0.2939840058468685]
+FrequencyNode [shift=11, frequency=0.3003549005460156]
+FrequencyNode [shift=24, frequency=0.3006309176298208]
+FrequencyNode [shift=3, frequency=0.301133361778672]
+FrequencyNode [shift=22, frequency=0.3022428052755441]
+FrequencyNode [shift=14, frequency=0.3058817655848433]
+FrequencyNode [shift=13, frequency=0.31779313719259705]
+Beginning shift decryption...
+Shift amount: 19
+Shift decryption complete
+Decrypted text: PREPARETHEFORCESWEATTACKATMIDNIGHT
 ```
